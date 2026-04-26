@@ -1,20 +1,60 @@
-// MyFirstCPPProject.cpp : This file contains the 'main' function. Program execution begins and ends there.
-//
-
-#include <iostream>
-
-int main()
+#include <iostream> // включення бібліотеки введення та вивдення
+int main() // вхідна точка в програму
 {
-    std::cout << "Hello World!\n";
+	// однорядковий коментар
+
+	int number = 10;
+	long lNumber = 1212121;
+	long long llNumber = 98432759843598236L;
+
+	float fNumber = 18.6f;
+	double dNumber = 18.9876786788;
+
+	char symbol = '\n';
+
+	bool booleanValue = true;
+
+	int variable;
+
+	const float PI = 3.14f;
+
+	// PI = 78.6;
+
+	//std::cout << variable << '\n';
+
+	variable = 10;
+
+	//std::cin >> variable;
+
+	std::cout << variable << '\n';
+
+	std::cout << ++variable << '\n';
+	std::cout << variable << '\n';
+
+	//variable++;
+	//std::cout << variable << '\n';
+	//variable--;
+	//std::cout << variable << '\n';
+
+	std::cout << "Hello World!\n";
+	std::cout << 10 << ' ' << 78 << ' ' << 9.8 << '\n';
+	std::cout << true << '\n';
+
+	std::cout << 10 + 12 << '\n';
+	std::cout << 10 - 12 << '\n';
+	std::cout << 10 / 12 << '\n';
+	std::cout << 10 * 12 << '\n';
+	std::cout << 10 % 12 << '\n';
+
+	std::cout << (10 == 12) << '\n';
+	std::cout << (10 != 12) << '\n';
+	std::cout << (10 > 12) << '\n';
+	std::cout << (10 < 12) << '\n';
+	std::cout << (10 >= 12) << '\n';
+	std::cout << (10 <= 12) << '\n';
 }
 
-// Run program: Ctrl + F5 or Debug > Start Without Debugging menu
-// Debug program: F5 or Debug > Start Debugging menu
-
-// Tips for Getting Started: 
-//   1. Use the Solution Explorer window to add/manage files
-//   2. Use the Team Explorer window to connect to source control
-//   3. Use the Output window to see build output and other messages
-//   4. Use the Error List window to view errors
-//   5. Go to Project > Add New Item to create new code files, or Project > Add Existing Item to add existing code files to the project
-//   6. In the future, to open this project again, go to File > Open > Project and select the .sln file
+/*
+	Це проєкт на C++
+	Вступне заняття по програмуванню мовою C++
+*/
