@@ -24,7 +24,7 @@ int main() // вхідна точка в програму
 
 	variable = 10;
 
-	//std::cin >> variable;
+	std::cin >> variable;
 
 	std::cout << variable << '\n';
 
